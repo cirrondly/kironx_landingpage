@@ -1,0 +1,64 @@
+{
+  "hero_pill": "Read less. Engage better on X.",
+  "hero_title": "Stop Scrolling - Start Growing",
+  "hero_subtitle": "KironX highlights which posts deserve your attention, and which you can safely ignore. - Make better engagement decisions on X, faster.",
+
+  "title_journey": "Stop wasting time on the wrong posts.",
+  "subtitle_journey": "Most people don’t need to post more. They need to read less, decide faster, and engage at the right moment.",
+
+  "pain_1_title": "The Noise",
+  "pain_1_description": "You scroll endlessly through threads, hot takes, memes, and recycled advice. Most of it isn’t worth your time, but you still read it.",
+
+  "pain_2_title": "The Missed Window",
+  "pain_2_description": "By the time you understand a post, the best replies are already written. You arrive late — or not at all.",
+
+  "pain_3_title": "The Fake Growth",
+  "pain_3_description": "Bots reply instantly. Humans hesitate. You either sound robotic — or invisible.",
+
+  "title_what_is": "What is KironX?",
+  "step_1_what_is": "KironX is a Chrome extension that helps you decide how to engage on X, without guessing.",
+  "step_2_what_is": "While you scroll, KironX highlights high-signal posts, flags what’s worth skipping, and surfaces the best moments to reply.",
+  "step_3_what_is": "Instead of reading everything, you focus only on what actually moves your account forward, <underline>in just a few minutes a day.</underline>",
+
+  "title_how_it_works": "How does KironX work?",
+  "step_1_how_it_works": "Install the extension and start scrolling on X.",
+  "step_2_how_it_works": "KironX adds smart signals directly to your feed to show what deserves your attention.",
+  "step_3_how_it_works": "Want sharper signals? Run a quick profile scan so KironX understands your niche, audience, and growth stage.",
+  "step_4_how_it_works": "This context improves every signal and suggestion, without changing how you use X.",
+
+  "title_different": "What makes KironX different?",
+  "step_1_different": "KironX doesn’t push you to engage more — it helps you engage only when it matters.",
+  "step_2_different": "Based on your context, it highlights:",
+  "step_3_different": "• posts worth your attention\n• moments where replying actually makes sense",
+  "step_4_different": "For each signal, you get a clear reason why it matters for your account.",
+  "step_5_different": "No guessing. No generic advice.",
+  "step_6_different": "If you want, KironX can also suggest a reply draft — which you edit and send in your own voice.",
+
+  "pricing_title": "One plan. Clear signal.",
+  "pricing_subtitle": "Everything you need to read less and engage smarter on X.",
+  "pricing_recurring": "Monthly • cancel anytime",
+  "pricing_when_billed": "Payment after extension install",
+  "pricing_pill": "One plan • full access",
+
+  "pricing_what_included_title": "What’s included",
+  "pricing_what_included_content": "Feed signals to spot what matters and what to skip - Optional profile scan (persona, niche & audience snapshot) - Engagement opportunities with clear reasoning - Editable reply drafts you can send in your own voice - Draft studio + chat with memory across sessions - Save your tone + topics for consistent positioning",
+
+  "pricing_best_for_title": "Best for",
+  "pricing_best_for_content": "Founders, builders, and creators who want to stop wasting time scrolling and make smarter engagement decisions on X.",
+
+  "pricing_donot_include_title": "What KironX won’t do",
+  "pricing_donot_include_content": "Auto-like / auto-follow loops - Spam tactics or robotic engagement",
+
+  "need_help": "Need help?",
+  "Error": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "Sorry, we couldn't find the page you're looking for."
+    },
+    "serverError": {
+      "title": "Something went wrong",
+      "description": "We encountered an unexpected error. Please try again later."
+    },
+    "backHome": "Back to Home"
+  }
+}

@@ -9,19 +9,35 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@tailwindcss/cli": "^4.1.18",
+    "@vercel/analytics": "^1.6.1",
+    "axios": "^1.7.2",
+    "gsap": "^3.14.2",
+    "imagesloaded": "^5.0.0",
+    "lenis": "^1.3.16",
+    "lucide-react": "0.556.0",
     "next": "16.1.3",
+    "next-intl": "^4.7.0",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "zustand": "^4.5.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/chrome": "^0.0.277",
+    "@types/imagesloaded": "^4.1.7",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.17",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.1.3",
-    "tailwindcss": "^4",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^4.1.18",
     "typescript": "^5"
   }
 }
